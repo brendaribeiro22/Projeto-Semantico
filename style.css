@@ -1,0 +1,125 @@
+body
+{
+    margin: 0;
+    font-family: sans-serif;
+    background-color: #c0b8b8;
+}
+
+.hero
+{
+    background-image: url(src/images/bg-3.jpg);
+    height: 500px;
+    background-size: cover;
+    background-position: right center;
+    color: white;
+    padding-top: 1px;
+}
+
+
+.hero_content
+{
+    margin: 50px auto 0 auto;
+    width: 80%;
+    text-align: center;
+}
+
+.hero_content h1
+{
+    
+    font-size: 50px;
+    text-shadow: 2px 2px 2px black ;
+    text-transform: uppercase;
+}
+
+.hero_content p
+{
+    display: inline-block;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 10px;
+    font-size: 18px;
+    border-bottom: 3px double white; 
+}
+
+
+.hero nav ul
+{
+    margin: 20px 80px 0 0;
+    text-align: right;
+}
+
+.hero nav li
+{
+    display: inline-block;
+    list-style-type: none;
+    margin-left: 20px;
+    
+}
+
+.hero nav a
+{
+    display: inline-block;
+    background-color: rgba(0, 0, 0, 0.521);
+    padding: 15px 20px 15px 20px;
+    color: white;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 2px solid white;
+    letter-spacing: 2px;
+}
+
+.hero nav a:hover
+{
+    background-color: rgba(0, 0, 0, 0.705);
+}
+
+main
+{
+    width: 90%;
+    margin: auto;
+    min-width: 600px;
+    max-width: 860px;
+}
+
+
+
+article
+{
+    background-color: white;
+    padding: 16px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+article h2
+{
+    border-bottom: 2px solid #ccc;
+    background-color: #eee;
+    padding: 10px ;
+    margin-top: 0;
+}
+
+article p
+{
+    text-align: justify;
+}
+
+.btn
+{
+    background-color: #cdc7c3;
+    display: block;
+    padding: 12px;
+    border-radius: 6px;
+    color: rgb(77, 8, 8);
+    margin-left: auto;
+    width: fit-content;
+}
+
+.rodape
+{
+    color: white;
+    background-color: #6b6c68;
+    text-align: center;
+    padding: 30px;
+    text-shadow: 2px 2px 2px black;
+    letter-spacing: 2px;
+}
